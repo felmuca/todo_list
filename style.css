@@ -1,0 +1,145 @@
+:root{
+  --bg:#f2f2f2;
+  --card:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --border:#d1d5db;
+  --ok:#2e7d32;
+  --danger:#c62828;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display:flex;
+  justify-content:center;
+  padding:40px 16px;
+}
+
+.app{
+  width: min(820px, 100%);
+  background: var(--card);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:24px;
+}
+
+.title{
+  margin:0 0 16px 0;
+  font-size:28px;
+}
+
+.controls{
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:16px;
+  background:#fafafa;
+  margin-bottom:18px;
+}
+
+.label{
+  display:block;
+  margin-bottom:8px;
+  color: var(--muted);
+  font-weight:700;
+}
+
+.control-row{
+  display:flex;
+  gap:10px;
+}
+
+.input{
+  flex:1;
+  padding:10px 12px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  outline:none;
+}
+
+.input:focus{
+  border-color:#9ca3af;
+}
+
+.btn{
+  border:none;
+  background: var(--ok);
+  color:#fff;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:700;
+}
+
+.btn:hover{ filter:brightness(0.95); }
+
+.error{
+  margin:10px 0 0 0;
+  color: var(--danger);
+  min-height: 18px;
+}
+
+.board{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+}
+
+.summary{
+  width: 180px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:14px;
+  background:#fafafa;
+}
+
+.summary p{
+  margin:0 0 10px 0;
+}
+
+.list{
+  flex:1;
+}
+
+.table{
+  width:100%;
+  border-collapse:collapse;
+  border:1px solid var(--border);
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.table th, .table td{
+  border-bottom:1px solid var(--border);
+  padding:10px;
+  text-align:left;
+  vertical-align:middle;
+}
+
+.table thead th{
+  background:#f9fafb;
+}
+
+.col-id{ width: 90px; }
+.col-check{ width: 60px; text-align:center; }
+.col-del{ width: 70px; text-align:center; }
+
+.center{ text-align:center; }
+
+.task-done{
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.icon-btn{
+  border:none;
+  background:transparent;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.icon-btn.del{ color: var(--danger); }

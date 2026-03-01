@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app">
+    <h1 class="title">Todo List</h1>
+
+    <section class="controls">
+      <label class="label" for="taskInput">Nueva tarea</label>
+      <div class="control-row">
+        <input id="taskInput" class="input" type="text" placeholder="Escribe una tarea..." />
+        <button id="addBtn" class="btn">Agregar</button>
+      </div>
+      <p id="errorMsg" class="error" aria-live="polite"></p>
+    </section>
+
+    <section class="board">
+      <aside class="summary">
+        <p><strong>Total:</strong> <span id="totalCount">0</span></p>
+        <p><strong>Realizadas:</strong> <span id="doneCount">0</span></p>
+      </aside>
+
+      <section class="list">
+        <table class="table">
+          <thead>
+            <tr>
+              <th class="col-id">ID</th>
+              <th>Tarea</th>
+              <th class="col-check">✔</th>
+              <th class="col-del">❌</th>
+            </tr>
+          </thead>
+          <tbody id="taskTbody"></tbody>
+        </table>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
